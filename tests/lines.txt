@@ -1,0 +1,49 @@
+# typed = drawn. A line without '=' must stay as it is. Every line is tried in capitals too.
+What is your favorite color? = What is your favourite colour?
+I organized the center. = I organised the centre.
+Our neighbor traveled to the theater. = Our neighbour travelled to the theatre.
+gray pajamas = grey pyjamas
+She analyzed the aluminum. = She analysed the aluminium.
+The jewelry was canceled. = The jewellery was cancelled.
+He has a sense of humor. = He has a sense of humour.
+colorful = colourful
+discolored = discoloured
+My apartment is on the second floor. = My flat is on the first floor.
+an apartment = a flat
+I took the elevator to my apartment. = I took the lift to my flat.
+I love fries and chips. = I love chips and crisps.
+The truck is on the sidewalk. = The lorry is on the pavement.
+We play soccer in the fall. = We play football in the autumn.
+Mom likes math. = Mum likes maths.
+My mom's cookies = My mum's biscuits
+I need an eraser. = I need a rubber.
+an elevator = a lift
+I'm on vacation. = I'm on holiday.
+Put the trash in the trash can. = Put the rubbish in the bin.
+Dude, this is awesome! = Mate, this is brilliant!
+The gas station is on the highway. = The petrol station is on the motorway.
+We waited in line. = We queued.
+Merry Christmas! = Happy Christmas!
+Santa isn't real. = Father Christmas isn't real.
+December 25, 2026 = 25 December 2026
+December 25 = 25 December
+July 4th = 4th July
+12/25/2026 = 25/12/2026
+7/4/2026 = 4/7/2026
+It is 72°F today. = It is 22°C today.
+32°F = 0°C
+100 °F = 38 °C
+a to z = a to zed
+Gen Z = Gen Zed
+It costs 5 percent. = It costs 5 per cent.
+The size of the prize = The size of the prize
+Colorado
+I live in Colorado.
+The horizon is wide.
+Hello, how are you?
+He seized the maize.
+5/6 of the class
+In May 2026
+Pizza and jazz
+The doctor and the actor
+Pearl Harbor
